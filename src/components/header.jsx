@@ -15,7 +15,7 @@ export default function Header() {
       <div className="flex items-center">
         <img
           className="w-24 mr-[15%]"
-          src="/public/navbar/WhatsApp Image 2025-08-27 at 14.40.03_02b8d081.jpg"
+          src="navbar/WhatsApp Image 2025-08-27 at 14.40.03_02b8d081.jpg"
           alt=""
         />
         <select onChange={handleChange} className="md:hidden">
